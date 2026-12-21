@@ -657,7 +657,6 @@ function sanitizeImported(key: string, value: unknown): { value: unknown; change
     const x = Number(n);
     return Number.isFinite(x) && x >= min && x <= max ? x : null;
   };
-  const changed = () => ({ value, changed: true });
   const keep = () => ({ value, changed: false });
 
   // 标量 / 简单结构
