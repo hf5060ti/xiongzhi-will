@@ -54,10 +54,10 @@ describe('结缔组织食物数据', () => {
   });
 
   it('权威条目数值与公开数据库一致', () => {
-    const tendon = CONNECTIVE_TISSUE_FOODS.find((f) => f.id === 'beef-tendon')!;
+    const tendon = CONNECTIVE_TISSUE_FOODS.find((f) => f.id === 'beef-tendon-ct')!;
     expect({ kcal: tendon.kcal, protein: tendon.protein, fat: tendon.fat, carb: tendon.carb })
       .toEqual({ kcal: 151, protein: 34.1, fat: 0.5, carb: 2.6 });
-    const feet = CONNECTIVE_TISSUE_FOODS.find((f) => f.id === 'chicken-feet')!;
+    const feet = CONNECTIVE_TISSUE_FOODS.find((f) => f.id === 'chicken-feet-ct')!;
     expect({ kcal: feet.kcal, protein: feet.protein, fat: feet.fat })
       .toEqual({ kcal: 215, protein: 19.4, fat: 14.6 });
   });

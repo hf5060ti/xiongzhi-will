@@ -15,7 +15,7 @@ export const SNACKS: IFood[] = [
   { id: 'protein-cookie', name: '蛋白曲奇', cat: 'snack', kcal: 450, protein: 20, fat: 20, carb: 50, fiber: 4, sodium: 200, vitFat: [], vitWater: [], minerals: [] },
   { id: 'cracker-whole-wheat', name: '全麦苏打饼干', cat: 'snack', kcal: 420, protein: 10, fat: 15, carb: 65, fiber: 5, sodium: 480, vitFat: [], vitWater: [], minerals: [] },
   { id: 'sports-drink', name: '运动饮料（每100ml）', cat: 'snack', kcal: 25, protein: 0, fat: 0, carb: 6.2, fiber: 0, sodium: 45, vitFat: [], vitWater: [], minerals: ['钠', '钾'], note: '含糖，长时间训练时补充' },
-  { id: 'beetroot-powder', name: '甜菜根粉', cat: 'snack', kcal: 378, protein: 12, fat: 1.5, carb: 78, fiber: 20, sodium: 200, vitFat: ['K'], vitWater: ['叶酸', 'C'], minerals: ['钾', '铁'], note: '硝酸盐高度浓缩，扩张血管、提升耐力；训练前 1–2 勺冲水（每日 5–10g）' },
+  { id: 'beetroot-powder-snack', name: '甜菜根粉', cat: 'snack', kcal: 378, protein: 12, fat: 1.5, carb: 78, fiber: 20, sodium: 200, vitFat: ['K'], vitWater: ['叶酸', 'C'], minerals: ['钾', '铁'], note: '硝酸盐高度浓缩，扩张血管、提升耐力；训练前 1–2 勺冲水（每日 5–10g）' },
 
   // ---- 公开食物成分数据扩充（56 条）：每 100g 参考值 ----
   { id: 'popcorn', name: '爆米花（无油）', cat: 'snack', kcal: 387, protein: 12, fat: 4.5, carb: 78, fiber: 15, sodium: 8, vitFat: ['E'], vitWater: ['B3'], minerals: ['镁'] },
@@ -28,12 +28,12 @@ export const SNACKS: IFood[] = [
   { id: 'orange-juice', name: '橙汁（100%）', cat: 'snack', kcal: 45, protein: 0.7, fat: 0.2, carb: 10.4, fiber: 0.2, sodium: 1, vitFat: [], vitWater: ['C', '叶酸'], minerals: ['钾'], note: '每 100ml' },
   { id: 'apple-juice', name: '苹果汁（100%）', cat: 'snack', kcal: 46, protein: 0.1, fat: 0.1, carb: 11.3, fiber: 0.2, sodium: 4, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '每 100ml' },
   { id: 'vegetable-juice', name: '蔬菜汁', cat: 'snack', kcal: 20, protein: 0.8, fat: 0.1, carb: 4, fiber: 0.8, sodium: 60, vitFat: ['A'], vitWater: ['C'], minerals: ['钾'], note: '每 100ml' },
-  { id: 'coconut-water', name: '椰子水', cat: 'snack', kcal: 19, protein: 0.7, fat: 0.2, carb: 3.7, fiber: 1.1, sodium: 105, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '天然电解质，每 100ml' },
+  { id: 'coconut-water-snack', name: '椰子水', cat: 'snack', kcal: 19, protein: 0.7, fat: 0.2, carb: 3.7, fiber: 1.1, sodium: 105, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '天然电解质，每 100ml' },
   { id: 'milk-tea', name: '奶茶（含糖）', cat: 'snack', kcal: 90, protein: 1, fat: 2.5, carb: 15, fiber: 0, sodium: 50, vitFat: [], vitWater: [], minerals: [], note: '含糖，每 100ml' },
   { id: 'bubble-tea', name: '珍珠奶茶', cat: 'snack', kcal: 110, protein: 1.2, fat: 3, carb: 19, fiber: 0, sodium: 60, vitFat: [], vitWater: [], minerals: [], note: '含糖与木薯珍珠，每 100ml' },
   { id: 'coffee-black', name: '黑咖啡', cat: 'snack', kcal: 2, protein: 0.2, fat: 0, carb: 0, fiber: 0, sodium: 2, vitFat: [], vitWater: ['B3'], minerals: ['钾'], note: '几乎无热量，每 100ml' },
   { id: 'latte', name: '拿铁（全脂）', cat: 'snack', kcal: 55, protein: 3, fat: 3, carb: 4.5, fiber: 0, sodium: 40, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['钙'], note: '每 100ml' },
-  { id: 'ice-cream', name: '冰淇淋（香草）', cat: 'snack', kcal: 207, protein: 3.5, fat: 11, carb: 24, fiber: 0, sodium: 80, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['钙'], note: '含糖' },
+  { id: 'ice-cream-snack', name: '冰淇淋（香草）', cat: 'snack', kcal: 207, protein: 3.5, fat: 11, carb: 24, fiber: 0, sodium: 80, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['钙'], note: '含糖' },
   { id: 'cake-sponge', name: '蛋糕（海绵）', cat: 'snack', kcal: 350, protein: 7, fat: 15, carb: 48, fiber: 1, sodium: 300, vitFat: ['A', 'D'], vitWater: ['B2'], minerals: ['钙'], note: '含糖与油脂' },
   { id: 'cheesecake', name: '芝士蛋糕', cat: 'snack', kcal: 321, protein: 5.5, fat: 22.5, carb: 25, fiber: 0.5, sodium: 300, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['钙'] },
   { id: 'cookie-butter', name: '曲奇饼干', cat: 'snack', kcal: 546, protein: 6, fat: 31.6, carb: 59.1, fiber: 1.4, sodium: 300, vitFat: ['A', 'E'], vitWater: ['B1'], minerals: ['钙'], note: '可能含反式脂肪' },
@@ -58,7 +58,7 @@ export const SNACKS: IFood[] = [
   { id: 'mass-gainer', name: '增肌粉', cat: 'snack', kcal: 400, protein: 25, fat: 5, carb: 65, fiber: 2, sodium: 300, vitFat: [], vitWater: [], minerals: ['钙'], note: '含大量麦芽糊精' },
   { id: 'pea-protein', name: '豌豆蛋白粉', cat: 'snack', kcal: 380, protein: 80, fat: 5, carb: 5, fiber: 5, sodium: 800, vitFat: [], vitWater: [], minerals: ['铁'], note: '植物蛋白来源' },
   { id: 'creatine', name: '肌酸（一水）', cat: 'snack', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 0, vitFat: [], vitWater: [], minerals: [], note: '训练补剂本身不提供热量；每日3-5g；⚠ 各品牌纯度/辅料不同，此为典型参考值，以产品包装为准' },
-  { id: 'honey', name: '蜂蜜', cat: 'snack', kcal: 321, protein: 0.4, fat: 0, carb: 79.5, fiber: 0, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '游离糖，仍需计入碳水' },
+  { id: 'honey-snack', name: '蜂蜜', cat: 'snack', kcal: 321, protein: 0.4, fat: 0, carb: 79.5, fiber: 0, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '游离糖，仍需计入碳水' },
   { id: 'maple-syrup', name: '枫糖浆', cat: 'snack', kcal: 260, protein: 0, fat: 0, carb: 67, fiber: 0, sodium: 10, vitFat: [], vitWater: [], minerals: ['钙', '钾'], note: '游离糖' },
   { id: 'sugar-white', name: '白砂糖', cat: 'snack', kcal: 400, protein: 0, fat: 0, carb: 99.9, fiber: 0, sodium: 1, vitFat: [], vitWater: [], minerals: [], note: '纯游离糖' },
   { id: 'jam', name: '果酱', cat: 'snack', kcal: 250, protein: 0.5, fat: 0.1, carb: 62, fiber: 1, sodium: 30, vitFat: [], vitWater: ['C'], minerals: [], note: '含糖高' },
@@ -158,9 +158,29 @@ export const SNACKS: IFood[] = [
   { id: 'daliyuan-bread', name: '达利园小面包', cat: 'snack', kcal: 380, protein: 8, fat: 12, carb: 58, fiber: 1, sodium: 300, vitFat: [], vitWater: ['B1'], minerals: [], note: '软面包+奶油夹心，一个约30g=114kcal；早餐应急但糖油不低；看配料表前几位是小麦粉、植物油、白砂糖' },
   { id: 'haoliyou-pie', name: '好丽友派', cat: 'snack', kcal: 430, protein: 5, fat: 16, carb: 68, fiber: 1, sodium: 180, vitFat: [], vitWater: [], minerals: [], note: '蛋糕+巧克力涂层+棉花糖夹心，一个约28g=120kcal；脂肪与糖双高；当加餐别整盒吃' },
   { id: 'snickers', name: '士力架', cat: 'snack', kcal: 480, protein: 9, fat: 22, carb: 60, fiber: 2, sodium: 200, vitFat: [], vitWater: [], minerals: ['镁'], phytochem: ['可可多酚'], note: '花生+焦糖+牛轧糖+巧克力，一条51g约245kcal；"横扫饥饿"是营销，实际是高糖高脂应急能量棒；运动前1小时可半条，日常别当零食；减脂期慎入' },
-  { id: 'quail-egg', name: '鹌鹑蛋（卤/熟）', cat: 'snack', kcal: 160, protein: 13, fat: 11, carb: 2, fiber: 0, sodium: 500, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['铁', '硒'], note: '1颗约10g=16kcal，10颗=160kcal；卤味款钠高（500mg/100g）；比鸡蛋小但营养密度接近，胆固醇含量与鸡蛋相当；3-5颗当加餐合适' },
-  { id: 'beef-jerky', name: '牛肉干', cat: 'snack', kcal: 350, protein: 45, fat: 10, carb: 15, fiber: 0, sodium: 2000, vitFat: [], vitWater: ['B12'], minerals: ['铁', '锌'], note: '【高蛋白但高钠】蛋白密度极高（45g/100g），是健身加餐好选择；但钠约2000mg/100g（一天上限2300mg），一次20-30g足够；选原味/风干款，别选蜜汁/沙嗲（糖更高）；一小包50g=175kcal' },
+  { id: 'quail-egg-snack', name: '鹌鹑蛋（卤/熟）', cat: 'snack', kcal: 160, protein: 13, fat: 11, carb: 2, fiber: 0, sodium: 500, vitFat: ['A', 'D'], vitWater: ['B2', 'B12'], minerals: ['铁', '硒'], note: '1颗约10g=16kcal，10颗=160kcal；卤味款钠高（500mg/100g）；比鸡蛋小但营养密度接近，胆固醇含量与鸡蛋相当；3-5颗当加餐合适' },
+  { id: 'beef-jerky-snack', name: '牛肉干', cat: 'snack', kcal: 350, protein: 45, fat: 10, carb: 15, fiber: 0, sodium: 2000, vitFat: [], vitWater: ['B12'], minerals: ['铁', '锌'], note: '【高蛋白但高钠】蛋白密度极高（45g/100g），是健身加餐好选择；但钠约2000mg/100g（一天上限2300mg），一次20-30g足够；选原味/风干款，别选蜜汁/沙嗲（糖更高）；一小包50g=175kcal' },
   { id: 'chicken-jerky', name: '鸡胸肉干', cat: 'snack', kcal: 300, protein: 50, fat: 3, carb: 15, fiber: 0, sodium: 1800, vitFat: [], vitWater: ['B6', 'B12'], minerals: ['锌'], note: '比牛肉干脂肪更低（3g vs 10g），蛋白更高；但口感更柴；钠仍高（1800mg/100g）；一次20-30g；看配料表选无添加蔗糖款；别整袋当饭吃' },
   { id: 'mao-er-ger-snack', name: '猫耳朵（零食）', cat: 'snack', kcal: 520, protein: 7, fat: 28, carb: 60, fiber: 1, sodium: 500, vitFat: [], vitWater: [], minerals: [], note: '【注意区分】这是零食版猫耳朵（油炸面制品，形似猫耳），不是山西面食猫耳朵；常见麻辣/牛排/蟹黄味；一小包60g=312kcal；油糖盐三高，追剧别停不下来' },
   { id: 'mahua', name: '麻花（油炸面食）', cat: 'snack', kcal: 480, protein: 9, fat: 22, carb: 62, fiber: 1, sodium: 400, vitFat: [], vitWater: ['B1'], minerals: [], note: '中国传统小吃，精制面粉搓成8字形油炸；天津大麻花/山西麻花/湖北麻花各有风味；一根约80g=384kcal；脂肪高但比薯片略低；甜/咸口味都有；配茶解腻；减脂期偶尔解馋' },
+
+  // ---- 用户点名：酒饮类补充（每100ml；酒精热量来自乙醇，不计入宏量） ----
+  { id: 'sake', name: '清酒（15%vol）', cat: 'snack', kcal: 105, protein: 0.5, fat: 0, carb: 5, fiber: 0, sodium: 3, vitFat: [], vitWater: [], minerals: ['钾'], note: '日本米酒，热量主要来自乙醇（约7kcal/g）与残糖；一合180ml≈190kcal；⚠ 饮酒伤肝、空腹勿饮，饮酒后禁驾驶；孕期绝对禁酒' },
+  { id: 'whisky', name: '威士忌（40%vol）', cat: 'snack', kcal: 235, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 1, vitFat: [], vitWater: [], minerals: [], note: '烈酒热量几乎全是乙醇；一杯50ml≈118kcal，纯饮不兑水；⚠ 高度酒伤胃黏膜与肝脏，空腹勿饮，饮酒后禁驾驶' },
+  { id: 'vodka', name: '伏特加（40%vol）', cat: 'snack', kcal: 231, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 1, vitFat: [], vitWater: [], minerals: [], note: '热量几乎全是乙醇，一杯50ml≈116kcal；兑果汁/汽水会把热量翻倍；⚠ 高度酒伤肝，饮酒后禁驾驶' },
+  { id: 'rum', name: '朗姆酒（40%vol）', cat: 'snack', kcal: 233, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 1, vitFat: [], vitWater: [], minerals: [], note: '甘蔗/糖蜜酿造的烈酒，热量来自乙醇；一杯50ml≈117kcal；⚠ 高度酒伤肝，饮酒后禁驾驶；孕期绝对禁酒' },
+  { id: 'plum-wine', name: '梅酒（12%vol，含糖）', cat: 'snack', kcal: 150, protein: 0.2, fat: 0, carb: 20, fiber: 0, sodium: 4, vitFat: [], vitWater: [], minerals: ['钾'], note: '梅子泡酒加大量糖，热量=乙醇+糖，远高于干红；一杯100ml≈150kcal；⚠ 甜酒易过量，伤肝且升糖；孕期绝对禁酒' },
+  { id: 'cocktail', name: '鸡尾酒（通用，含糖）', cat: 'snack', kcal: 130, protein: 0.2, fat: 0, carb: 14, fiber: 0, sodium: 10, vitFat: [], vitWater: [], minerals: [], note: '基酒+糖浆/果汁，热量随配方波动极大（约100–250kcal/100ml）；⚠ 甜味掩盖酒精度，容易过量；饮酒后禁驾驶' },
+
+  // ---- 用户点名第四批：糖果 ----
+  { id: 'lollipop', name: '棒棒糖', cat: 'snack', kcal: 395, protein: 0, fat: 0, carb: 98, fiber: 0, sodium: 5, vitFat: [], vitWater: [], minerals: [], note: '几乎纯糖（蔗糖/麦芽糖浆），一颗约10g≈40kcal；孩子蛀牙风险高，成人减脂期纯空热量；无营养密度，别当加餐' },
+  { id: 'alpenliebe-bag', name: '阿尔卑斯奶糖（一小袋约40g）', cat: 'snack', kcal: 410, protein: 4, fat: 6, carb: 84, fiber: 0.3, sodium: 120, vitFat: [], vitWater: [], minerals: ['钙'], note: '奶糖=糖+奶粉+植物油，一小袋约40g≈164kcal；含糖量极高，钠也不低；"奶糖"的奶只是风味，不是补钙来源；减脂期少碰，吃完记得刷牙' },
+
+  // ---- 用户点名第五批：曲奇 / 甜甜圈 ----
+  { id: 'butter-cookie', name: '黄油曲奇（普通市售）', cat: 'snack', kcal: 480, protein: 6, fat: 25, carb: 60, fiber: 1, sodium: 320, vitFat: ['A', 'E'], vitWater: ['B1'], minerals: ['钙'], note: '黄油+糖+面粉，酥脆靠高油脂；一块约15g≈72kcal，一小包100g≈480kcal；与库内「曲奇饼干」（546kcal）口径接近，此为普通市售中值；含糖油，减脂期控量' },
+  { id: 'donut', name: '甜甜圈', cat: 'snack', kcal: 420, protein: 5, fat: 22, carb: 52, fiber: 1.2, sodium: 380, vitFat: [], vitWater: ['B1'], minerals: [], note: '油炸面圈+糖霜/巧克力涂层，一个约60g≈250kcal；糖油双高、精制碳水，升糖快；纯空热量无营养密度，解馋可以别当早餐' },
+
+  // ---- 用户点名第六批：芝麻球 / 芝麻丸 ----
+  { id: 'zhimaqiu-fried', name: '油炸芝麻球（麻球）', cat: 'snack', kcal: 420, protein: 5, fat: 20, carb: 58, fiber: 2, sodium: 180, vitFat: [], vitWater: ['B1'], minerals: ['钙', '铁'], note: '糯米粉搓球裹芝麻油炸，空心膨大；一个约50g≈210kcal，吸油多；芝麻提供钙和维生素E，但油炸+糖馅热量高；与「芝麻丸（养生）」完全不同，别混淆' },
+  { id: 'zhimawan', name: '芝麻丸（养生丸）', cat: 'snack', kcal: 470, protein: 12, fat: 30, carb: 35, fiber: 6, sodium: 20, vitFat: ['E'], vitWater: ['B1'], minerals: ['钙', '铁', '镁'], phytochem: ['芝麻木脂素', '芝麻素'], note: '黑芝麻+蜂蜜/麦芽糖搓丸，非油炸；芝麻脂肪高（约50%）但以不饱和脂肪为主，钙/铁/维E丰富；一颗约15g≈70kcal，一天2颗即可；糖分不低，别当零嘴整盒吃' },
 ];

@@ -40,6 +40,10 @@ export interface IFood {
   minerals?: string[]; // 主要矿物质
   phytochem?: string[]; // 植物化学物 / 活性成分（如花青素、番茄红素、萝卜硫素）
   note?: string; // 嘌呤等特别提醒
+  /** 数据来源：cfcd = 《中国食物成分表》标准版第6版实测值（权威实测优先于宏量粗算） */
+  source?: 'cfcd';
+  /** 来源数据相对宏量粗算偏差的书面理由；source='cfcd' 且偏差>35% 时必填 */
+  sourceReason?: string;
   /** 蛋白质类型：'collagen' = 以胶原蛋白/明胶为主的不完全蛋白（脆骨、筋膜、肌腱、蹄筋）。
    *  用于吸收提示：需搭配完全蛋白与维生素 C，不能单独计入增肌蛋白目标。 */
   proteinProfile?: 'collagen';

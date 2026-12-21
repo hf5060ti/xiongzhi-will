@@ -338,6 +338,8 @@ export default function BodyDataPage() {
               体脂总量 {d.fatCeiling.fatMassKg} kg（{d.weight} kg × {d.fat}%）× 每 kg 脂肪每天最多释放约 70 kcal
               = {d.fatCeiling.kcalPerDay} kcal；÷ 7700 kcal/kg ≈ {d.fatCeiling.fatGPerDay} g 脂肪/天。
               体脂越多，可动员的脂肪组织越多，上限越高。
+              口径说明：70 kcal/kg/天为科普量级估计（文献常见 30–70，随训练状态与测量方法波动），7700 kcal/kg 为经典换算；
+              此处是「理论天花板」，不是目标值、不是医嘱，不得据此压低热量摄入。
             </p>
             <div className="mt-3 rounded-md border border-primary/30 bg-primary/5 p-3">
               <p className="text-sm font-medium text-foreground">健康减脂 · 安全前提</p>

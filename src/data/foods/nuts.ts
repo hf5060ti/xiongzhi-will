@@ -6,8 +6,8 @@ import type { IFood } from './types';
 
 export const NUTS: IFood[] = [
   // ---- 坚果 ----
-  { id: 'walnut', name: '核桃', cat: 'nuts', kcal: 654, protein: 15, fat: 65, carb: 14, fiber: 7, sodium: 2, vitFat: ['E'], vitWater: ['B1', 'B6'], minerals: ['镁'], note: '欧米伽3丰富，每日一小把' },
-  { id: 'almond', name: '巴旦木（杏仁）', cat: 'nuts', kcal: 579, protein: 21, fat: 50, carb: 22, fiber: 12.5, sodium: 1, vitFat: ['E'], vitWater: ['B2'], minerals: ['镁', '钙'] },
+  { id: 'walnut-nuts', name: '核桃', cat: 'nuts', kcal: 654, protein: 15, fat: 65, carb: 14, fiber: 7, sodium: 2, vitFat: ['E'], vitWater: ['B1', 'B6'], minerals: ['镁'], note: '欧米伽3丰富，每日一小把' },
+  { id: 'almond-nuts', name: '巴旦木（杏仁）', cat: 'nuts', kcal: 579, protein: 21, fat: 50, carb: 22, fiber: 12.5, sodium: 1, vitFat: ['E'], vitWater: ['B2'], minerals: ['镁', '钙'] },
   { id: 'cashew', name: '腰果', cat: 'nuts', kcal: 553, protein: 18, fat: 44, carb: 30, fiber: 3.3, sodium: 12, vitFat: ['E', 'K'], vitWater: ['B6', '叶酸'], minerals: ['镁', '锌'] },
   { id: 'hazelnut', name: '榛子', cat: 'nuts', kcal: 628, protein: 15, fat: 61, carb: 17, fiber: 9.7, sodium: 0, vitFat: ['E'], vitWater: ['B1', 'B6'], minerals: ['镁'] },
   { id: 'pistachio', name: '开心果', cat: 'nuts', kcal: 562, protein: 20, fat: 45, carb: 28, fiber: 10, sodium: 1, vitFat: ['E', 'K'], vitWater: ['B6'], minerals: ['钾', '镁'] },
@@ -29,7 +29,7 @@ export const NUTS: IFood[] = [
   // ---- 油脂 ----
   { id: 'olive-oil', name: '橄榄油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 2, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: '1 汤匙约 10g，120kcal' },
   { id: 'flaxseed-oil', name: '亚麻籽油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: '欧米伽3丰富，不宜高温' },
-  { id: 'coconut-oil', name: '椰子油', cat: 'nuts', kcal: 862, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['K'], vitWater: [], minerals: [], note: '饱和脂肪为主，适量' },
+  { id: 'coconut-oil-nuts', name: '椰子油', cat: 'nuts', kcal: 862, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['K'], vitWater: [], minerals: [], note: '饱和脂肪为主，适量' },
   { id: 'peanut-oil', name: '花生油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [] },
   { id: 'grape-seed-oil', name: '葡萄籽油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: '烟点高，适合高温烹饪' },
 
@@ -49,7 +49,7 @@ export const NUTS: IFood[] = [
   { id: 'corn-oil', name: '玉米油', cat: 'nuts', kcal: 895, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E'], vitWater: [], minerals: [] },
   { id: 'walnut-oil', name: '核桃油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: 'ω-3 含量高，适合凉拌' },
   { id: 'hemp-oil', name: '火麻油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: 'ω-3/ω-6 比例接近 1:3' },
-  { id: 'ghee', name: '酥油', cat: 'nuts', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 2, vitFat: ['A', 'D', 'E', 'K'], vitWater: [], minerals: [], note: '高脂，含共轭亚油酸' },
+  { id: 'ghee-nuts', name: '酥油', cat: 'nuts', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 2, vitFat: ['A', 'D', 'E', 'K'], vitWater: [], minerals: [], note: '高脂，含共轭亚油酸' },
   { id: 'lard', name: '猪油', cat: 'nuts', kcal: 897, protein: 0, fat: 99.6, carb: 0.2, fiber: 0, sodium: 10, vitFat: ['D'], vitWater: [], minerals: [], note: '饱和脂肪比例高' },
 
   // ---- 用户点名补充油脂 / 芝麻制品 ----
@@ -60,8 +60,12 @@ export const NUTS: IFood[] = [
   { id: 'soybean-oil', name: '大豆油', cat: 'nuts', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], phytochem: ['亚油酸（Omega-6）'], note: '国内最常见烹饪油；Omega-6偏高，建议与橄榄油/紫苏油搭配' },
   { id: 'blacksesame-paste', name: '黑芝麻酱', cat: 'nuts', kcal: 600, protein: 20, fat: 50, carb: 20, fiber: 14, sodium: 20, vitFat: ['E'], vitWater: ['B1', 'B2'], minerals: ['钙', '铁'], phytochem: ['芝麻木脂素', '花青素（黑芝麻皮）'], note: '钙铁丰富；选无添加糖/盐款；抹面包或拌菜一勺约15g' },
   { id: 'sesame-paste', name: '芝麻酱（白芝麻酱）', cat: 'nuts', kcal: 630, protein: 20, fat: 53, carb: 22, fiber: 6, sodium: 20, vitFat: ['E'], vitWater: ['B1'], minerals: ['钙', '铁'], phytochem: ['芝麻木脂素'], note: '北方涮肉/热干面核心调料；钙含量高但热量也高，一勺15g约95kcal' },
-  { id: 'butter', name: '黄油（淡味）', cat: 'nuts', kcal: 717, protein: 0.9, fat: 81, carb: 0.1, fiber: 0, sodium: 11, vitFat: ['A', 'D', 'E'], vitWater: [], minerals: [], note: '乳脂肪提炼，饱和脂肪高；烘焙/煎牛排少量；国内常以淡味黄油替代酥油' },
+  { id: 'butter-nuts', name: '黄油（淡味）', cat: 'nuts', kcal: 717, protein: 0.9, fat: 81, carb: 0.1, fiber: 0, sodium: 11, vitFat: ['A', 'D', 'E'], vitWater: [], minerals: [], note: '乳脂肪提炼，饱和脂肪高；烘焙/煎牛排少量；国内常以淡味黄油替代酥油' },
 
   // ---- 用户点名补充 ----
   { id: 'palm-oil', name: '棕榈油', cat: 'nuts', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['A（胡萝卜素，红棕榈油）', 'E'], vitWater: [], minerals: [], phytochem: [], note: '热带植物油，饱和脂肪约50%（棕榈酸），常温半固态；便宜、烟点高、保质期长，广泛用于加工食品/方便面/薯片/外卖油炸；营养上不如橄榄油/菜籽油，饱和脂肪过高不利血脂；天然红棕榈油含β-胡萝卜素，但精炼后变黄无味；1汤匙（14g）=126kcal' },
+
+  // ---- 用户点名第六批：炒制坚果 ----
+  { id: 'cashew-roasted', name: '炒腰果（盐焗/清炒）', cat: 'nuts', kcal: 560, protein: 17, fat: 46, carb: 29, fiber: 3, sodium: 280, vitFat: ['E', 'K'], vitWater: ['B6', '叶酸'], minerals: ['镁', '锌'], note: '腰果炒制后水分减少、热量略升（生腰果553kcal/100g）；盐焗款钠高（280mg/100g）；不饱和脂肪为主但热量密度大，一小把20g≈112kcal，别整袋吃' },
+  { id: 'chestnut-roasted', name: '炒栗子（糖炒栗子）', cat: 'nuts', kcal: 245, protein: 3, fat: 1.5, carb: 53, fiber: 6, sodium: 15, vitFat: [], vitWater: ['B1', 'C'], minerals: ['钾', '镁'], note: '糖炒栗子水分少于生栗子（213kcal），碳水密度更高；10颗约200g可食部≈490kcal；本质是淀粉类主食而非坚果，减脂期当主食计、别当零食；糖炒表层糖分另算' },
 ];

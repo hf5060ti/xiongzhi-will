@@ -33,7 +33,7 @@ import type { IFood } from './types';
 /** 蛋白质类型标记：'collagen' = 以胶原蛋白/明胶为主的不完全蛋白 */
 export const CONNECTIVE_TISSUE_FOODS: IFood[] = [
   {
-    id: 'chicken-cartilage',
+    id: 'chicken-cartilage-ct',
     name: '鸡脆骨（鸡膝软骨，生）',
     cat: 'meat',
     kcal: 165,
@@ -50,7 +50,7 @@ export const CONNECTIVE_TISSUE_FOODS: IFood[] = [
     note: '估算参考值（±20%）：以 USDA 鸡爪 [2] 为基准、按软骨含水量更高下调脂肪；非实测。富含Ⅱ型胶原，需久煮软化。',
   },
   {
-    id: 'beef-cartilage',
+    id: 'beef-cartilage-ct',
     name: '牛脆骨（牛肋软骨，生）',
     cat: 'meat',
     kcal: 130,
@@ -67,7 +67,7 @@ export const CONNECTIVE_TISSUE_FOODS: IFood[] = [
     note: '估算参考值（±20%）：以牛蹄筋 [1] 与软骨含水量推算；非实测。钙磷来自软骨基质，久炖后更易咀嚼。',
   },
   {
-    id: 'beef-tendon',
+    id: 'beef-tendon-ct',
     name: '牛蹄筋 / 肌腱（生）',
     cat: 'meat',
     kcal: 151,
@@ -101,7 +101,7 @@ export const CONNECTIVE_TISSUE_FOODS: IFood[] = [
     note: '近似值（±20%）：以牛蹄筋 [1] 同属致密结缔组织推算；非实测。肌外膜/肌束膜以Ⅰ、Ⅲ型胶原为主。',
   },
   {
-    id: 'chicken-feet',
+    id: 'chicken-feet-ct',
     name: '鸡爪（带皮，煮）',
     cat: 'meat',
     kcal: 215,

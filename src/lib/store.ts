@@ -647,6 +647,79 @@ export function exportAllData(): string {
   return JSON.stringify({ version: DATA_VERSION, exportedAt: new Date().toISOString(), data }, null, 2);
 }
 
+/**
+ * 导入清洗：外部备份可能来自旧版本或被手工改坏，直接 setItem 会让 NaN/负数
+ * 进入图表与计算链路。这里按已知键的最小契约过滤，未知键原样保留（向前兼容）。
+ * 返回 changed 供调用方提示用户「已修复 N 处异常」。
+ */
+function sanitizeImported(key: string, value: unknown): { value: unknown; changed: boolean } {
+  const finite = (n: unknown, min: number, max: number): number | null => {
+    const x = Number(n);
+    return Number.isFinite(x) && x >= min && x <= max ? x : null;
+  };
+  const changed = () => ({ value, changed: true });
+  const keep = () => ({ value, changed: false });
+
+  // 标量 / 简单结构
+  if (key === 'weight' || key === 'last-backup' || key === 'data-version') {
+    const range = key === 'weight' ? [0, 500] : [0, Number.MAX_SAFE_INTEGER];
+    const n = finite(value, range[0], range[1]);
+    return n === null ? { value: 0, changed: true } : (n === value ? keep() : { value: n, changed: true });
+  }
+  if (key === 'sex') {
+    return value === 'male' || value === 'female' ? keep() : { value: '', changed: true };
+  }
+
+  // 记录数组：逐条过滤非法项，不能让一条坏数据毁掉整张图
+  if (['measurements', 'performance-logs', 'training-logs', 'light-entries', 'daily-log'].includes(key)) {
+    if (!Array.isArray(value)) return { value: [], changed: true };
+    const before = JSON.stringify(value);
+    let out: unknown;
+    if (key === 'measurements') {
+      out = (value as MeasurementEntry[])
+        .filter((e) => e && typeof e.date === 'string')
+        .map((e) => ({ date: e.date, values: sanitizeMeasureValues(e.values) }))
+        .filter((e) => Object.keys(e.values).length > 0);
+    } else if (key === 'daily-log') {
+      out = (value as LogEntry[]).filter(
+        (e) => e && typeof e.name === 'string' && finite(e.kcal, 0, 5000) !== null && finite(e.grams, 0, 10000) !== null,
+      );
+    } else if (key === 'light-entries') {
+      out = (value as LightEntry[]).filter(
+        (e) => e && typeof e.date === 'string' && finite(e.weight, 0, 500) !== null,
+      );
+    } else if (key === 'training-logs') {
+      out = (value as TrainingLog[]).filter((e) => e && typeof e.date === 'string' && Array.isArray(e.exercises));
+    } else {
+      const v = value as Partial<PerformanceLogs>;
+      out = {
+        strength: Array.isArray(v?.strength) ? v.strength.filter((e) => e && finite(e.value, 0, 2000) !== null) : [],
+        endurance: Array.isArray(v?.endurance) ? v.endurance.filter((e) => e && finite(e.value, 0, 100000) !== null) : [],
+        athletic: Array.isArray(v?.athletic) ? v.athletic.filter((e) => e && finite(e.value, 0, 100000) !== null) : [],
+      };
+    }
+    return JSON.stringify(out) === before ? keep() : { value: out, changed: true };
+  }
+
+  // 身体档案：字段是字符串，但数值字段不能是 "abc"/"NaN"
+  if (key === 'body') {
+    const raw = value as Partial<BodyProfile>;
+    if (!raw || typeof raw !== 'object') return { value: BODY_DEFAULTS, changed: true };
+    const out = { ...BODY_DEFAULTS, ...raw };
+    let bad = false;
+    for (const k of ['age', 'heightCm', 'weightKg', 'bodyFatPct', 'wristCm', 'ankleCm'] as const) {
+      const s = String(out[k] ?? '');
+      if (s.trim() !== '' && finite(s, 0, k === 'bodyFatPct' ? 100 : 300) === null) {
+        (out[k] as string) = '';
+        bad = true;
+      }
+    }
+    return bad ? { value: out, changed: true } : keep();
+  }
+
+  return keep();
+}
+
 export function importAllData(json: string): { success: boolean; count: number; error?: string; warning?: string } {
   try {
     const parsed = JSON.parse(json);
@@ -661,13 +734,18 @@ export function importAllData(json: string): { success: boolean; count: number; 
       warning = `这是 v${version} 版备份，当前网站为 v${DATA_VERSION} 数据结构。已尽力导入，但个别较新字段可能无法识别，建议升级到最新版网站后再导出。`;
     }
     let count = 0;
+    let repaired = 0;
     for (const [key, value] of Object.entries(parsed.data)) {
-      localStorage.setItem(`${NS}:${key}`, JSON.stringify(value));
+      // 导入不可逆地覆盖本地数据：先按各结构的契约清洗，坏字段隔离而不是污染图表。
+      const clean = sanitizeImported(key, value);
+      if (clean.changed) repaired++;
+      localStorage.setItem(`${NS}:${key}`, JSON.stringify(clean.value));
       count++;
     }
     // 导入后把数据版本号落回本地，供未来结构升级时做迁移判断
     write('data-version', Math.max(version, 1));
-    return { success: true, count, warning };
+    const repairNote = repaired > 0 ? `已修复 ${repaired} 处异常字段（非法数值已隔离）。` : undefined;
+    return { success: true, count, warning: [warning, repairNote].filter(Boolean).join(' ') || undefined };
   } catch {
     return { success: false, count: 0, error: 'JSON 解析失败' };
   }

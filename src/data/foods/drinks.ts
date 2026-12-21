@@ -100,7 +100,7 @@ export const DRINKS: IFood[] = [
 
   // ---- 碳酸饮料（用户点名）----
   { id: 'cola-classic', name: '可口可乐（经典含糖）', cat: 'drink', kcal: 42, protein: 0, fat: 0, carb: 10.6, fiber: 0, sodium: 5, vitFat: [], vitWater: ['B族少量'], minerals: [], note: '每100ml约42kcal；一罐330ml≈139kcal（约35g糖=7块方糖）；液体糖，减脂期绝对避开；无糖款见下' },
-  { id: 'cola-zero', name: '零度可乐（无糖）', cat: 'drink', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 8, vitFat: [], vitWater: [], minerals: [], note: '零糖零卡，用阿斯巴甜/安赛蜜代糖；解渴解馋可以，但代糖长期影响肠道菌群/胰岛素敏感性证据仍在研究；别当水喝' },
+  { id: 'cola-zero-drink', name: '零度可乐（无糖）', cat: 'drink', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 8, vitFat: [], vitWater: [], minerals: [], note: '零糖零卡，用阿斯巴甜/安赛蜜代糖；解渴解馋可以，但代糖长期影响肠道菌群/胰岛素敏感性证据仍在研究；别当水喝' },
   { id: 'pepsi-classic', name: '百事可乐（经典含糖）', cat: 'drink', kcal: 41, protein: 0, fat: 0, carb: 10.6, fiber: 0, sodium: 7, vitFat: [], vitWater: [], minerals: [], note: '与可口可乐热量接近；一罐330ml≈135kcal；糖含量几乎一样' },
   { id: 'pepsi-max', name: '百事极度（无糖）', cat: 'drink', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 10, vitFat: [], vitWater: [], minerals: [], note: '百事无糖款；与零度类似' },
   { id: 'sprite', name: '雪碧（柠檬味碳酸）', cat: 'drink', kcal: 41, protein: 0, fat: 0, carb: 10.6, fiber: 0, sodium: 9, vitFat: [], vitWater: ['维C（少量添加）'], minerals: [], note: '柠檬味汽水；一罐330ml≈135kcal；糖与可乐接近；柠檬味主要来自香精' },
@@ -117,12 +117,12 @@ export const DRINKS: IFood[] = [
 
   // ---- 椰汁/植物蛋白饮料 ----
   { id: 'special-forces-coconut', name: '特种兵椰子汁', cat: 'drink', kcal: 55, protein: 0.5, fat: 3.5, carb: 6, fiber: 0.3, sodium: 20, vitFat: ['A'], vitWater: [], minerals: ['钾'], note: '椰肉榨汁+水+糖；脂肪来自椰肉（饱和脂肪为主）；一瓶500ml≈275kcal；椰树/特种兵类似；别当健康饮品' },
-  { id: 'coconut-water', name: '椰子水（纯，非椰奶）', cat: 'drink', kcal: 19, protein: 0.2, fat: 0.2, carb: 3.7, fiber: 0.5, sodium: 105, vitFat: [], vitWater: ['C'], minerals: ['钾（极高）', '钠', '镁'], phytochem: [], note: '天然等渗电解质饮料；钾含量极高（约250mg/100ml），比香蕉还高；运动后补水补电解质；低糖低卡；注意：椰子水≠椰奶（椰奶是椰肉榨的，脂肪高）' },
+  { id: 'coconut-water-drink', name: '椰子水（纯，非椰奶）', cat: 'drink', kcal: 19, protein: 0.2, fat: 0.2, carb: 3.7, fiber: 0.5, sodium: 105, vitFat: [], vitWater: ['C'], minerals: ['钾（极高）', '钠', '镁'], phytochem: [], note: '天然等渗电解质饮料；钾含量极高（约250mg/100ml），比香蕉还高；运动后补水补电解质；低糖低卡；注意：椰子水≠椰奶（椰奶是椰肉榨的，脂肪高）' },
 
   // ---- 奶茶/果茶（参考蜜雪冰城）----
   { id: 'mixue-lemon-water', name: '柠檬水（蜜雪冰城标准）', cat: 'drink', kcal: 25, protein: 0, fat: 0, carb: 6, fiber: 0.2, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '蜜雪冰城招牌；一杯中杯约25kcal（少冰半糖）；柠檬水是奶茶店最低卡选择；选无糖/少糖' },
   { id: 'mixue-milk-tea', name: '奶茶（蜜雪冰城原味）', cat: 'drink', kcal: 80, protein: 1, fat: 2.5, carb: 13, fiber: 0, sodium: 30, vitFat: [], vitWater: [], minerals: [], note: '奶精+茶+糖；中杯约300ml≈240kcal；奶精（植脂末）含反式脂肪；减脂期尽量避开；想喝奶盖/珍珠再加100-150kcal' },
-  { id: 'milk-tea-bubble', name: '珍珠奶茶（常规）', cat: 'drink', kcal: 90, protein: 1.5, fat: 2.5, carb: 16, fiber: 0.2, sodium: 35, vitFat: [], vitWater: [], minerals: [], note: '奶茶+珍珠（木薯粉圆）；一杯500ml≈450kcal；珍珠本身是淀粉，没营养但吸糖水；一杯=一顿饭的热量；减脂期偶尔解馋' },
+  { id: 'milk-tea-bubble-drink', name: '珍珠奶茶（常规）', cat: 'drink', kcal: 90, protein: 1.5, fat: 2.5, carb: 16, fiber: 0.2, sodium: 35, vitFat: [], vitWater: [], minerals: [], note: '奶茶+珍珠（木薯粉圆）；一杯500ml≈450kcal；珍珠本身是淀粉，没营养但吸糖水；一杯=一顿饭的热量；减脂期偶尔解馋' },
 
   // ---- 酒类（用户点名，标注危害）----
   { id: 'alcohol-baijiu', name: '白酒（52度，每100ml）', cat: 'drink', kcal: 310, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 0, vitFat: [], vitWater: ['B族（极少量）'], minerals: [], note: '【酒精危害】1g酒精=7kcal；白酒几乎全是空热量；长期饮酒伤肝、升血压、增加癌症风险（WHO一类致癌物）；中国居民膳食指南建议男性一天酒精不超25g（约白酒50ml），女性不超15g；喝多了训练效果归零（酒精抑制蛋白合成24-48小时）' },

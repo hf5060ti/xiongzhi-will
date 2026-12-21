@@ -13,7 +13,7 @@ export const CONDIMENTS: IFood[] = [
   { id: 'sweet-flour-paste', name: '甜面酱', cat: 'condiment', kcal: 136, protein: 5.5, fat: 0.3, carb: 30.5, fiber: 0.8, sodium: 2097, vitFat: [], vitWater: ['B1', 'B3'], minerals: ['钾'], note: '发酵面酱，糖与钠双高，配烤鸭少蘸' },
   { id: 'light-soy', name: '生抽酱油', cat: 'condiment', kcal: 63, protein: 9.1, fat: 0.2, carb: 5.6, fiber: 0, sodium: 5757, vitFat: [], vitWater: ['B2', 'B3'], minerals: ['钾'], note: '高钠，1 汤匙约 10g 含钠约 575mg' },
   { id: 'dark-soy', name: '老抽酱油', cat: 'condiment', kcal: 102, protein: 9.4, fat: 0.3, carb: 18.6, fiber: 0, sodium: 6100, vitFat: [], vitWater: ['B2', 'B3'], minerals: ['钾'], note: '含焦糖色，钠更高，上色用少量' },
-  { id: 'oyster-sauce', name: '蚝油', cat: 'condiment', kcal: 114, protein: 4.5, fat: 0.3, carb: 22.6, fiber: 0, sodium: 4300, vitFat: [], vitWater: ['B12'], minerals: ['锌'], note: '贝类浓缩鲜味，嘌呤中高，痛风少用' },
+  { id: 'oyster-sauce-condiment', name: '蚝油', cat: 'condiment', kcal: 114, protein: 4.5, fat: 0.3, carb: 22.6, fiber: 0, sodium: 4300, vitFat: [], vitWater: ['B12'], minerals: ['锌'], note: '贝类浓缩鲜味，嘌呤中高，痛风少用' },
   { id: 'chili-paste', name: '辣椒酱', cat: 'condiment', kcal: 105, protein: 4.2, fat: 1.5, carb: 20.5, fiber: 3, sodium: 2700, vitFat: ['A', 'K'], vitWater: ['C'], minerals: ['钾'], phytochem: ['辣椒素'], note: '辣椒素促代谢、增食欲；高钠' },
   { id: 'garlic-chili-paste', name: '蒜蓉辣酱', cat: 'condiment', kcal: 90, protein: 2.5, fat: 1, carb: 18, fiber: 2.5, sodium: 2400, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['辣椒素', '大蒜素'], note: '高钠，注意份量' },
   { id: 'sha-cha-sauce', name: '沙茶酱', cat: 'condiment', kcal: 415, protein: 18.5, fat: 32, carb: 14, fiber: 4, sodium: 3900, vitFat: ['E'], vitWater: ['B3'], minerals: ['锌', '硒'], note: '虾米/花生制，高脂高钠，嘌呤中高' },
@@ -45,7 +45,7 @@ export const CONDIMENTS: IFood[] = [
   { id: 'white-pepper', name: '白胡椒', cat: 'condiment', kcal: 296, protein: 10.4, fat: 2.1, carb: 69, fiber: 26, sodium: 20, vitFat: ['K'], vitWater: ['B3', 'B6'], minerals: ['镁'], phytochem: ['胡椒碱'], note: '去籽胡椒，辛辣略轻' },
   { id: 'sichuan-pepper', name: '花椒', cat: 'condiment', kcal: 258, protein: 6.7, fat: 8.9, carb: 66.5, fiber: 28, sodium: 40, vitFat: ['E', 'K'], vitWater: ['B1', 'B2'], minerals: ['钙', '镁'], phytochem: ['花椒麻素'], note: '麻感促唾液分泌助食欲，川菜灵魂' },
   { id: 'cumin', name: '孜然', cat: 'condiment', kcal: 375, protein: 17.8, fat: 22.3, carb: 44.2, fiber: 10.5, sodium: 168, vitFat: ['E', 'K'], vitWater: ['B3', 'B6'], minerals: ['铁', '钙', '镁'], phytochem: ['孜然醛'], note: '烤肉搭档，铁含量可观' },
-  { id: 'fennel', name: '茴香籽', cat: 'condiment', kcal: 345, protein: 15.8, fat: 14.9, carb: 48, fiber: 40, sodium: 88, vitFat: ['E', 'K'], vitWater: ['B3'], minerals: ['钙', '镁', '铁'], phytochem: ['茴香脑'], note: '纤维极高，助消化' },
+  { id: 'fennel-seed', name: '茴香籽', cat: 'condiment', kcal: 345, protein: 15.8, fat: 14.9, carb: 48, fiber: 40, sodium: 88, vitFat: ['E', 'K'], vitWater: ['B3'], minerals: ['钙', '镁', '铁'], phytochem: ['茴香脑'], note: '纤维极高，助消化' },
   { id: 'cinnamon', name: '肉桂', cat: 'condiment', kcal: 247, protein: 4, fat: 1.2, carb: 81, fiber: 53, sodium: 10, vitFat: ['E', 'K'], vitWater: ['B1', 'B3'], minerals: ['钙', '锰'], phytochem: ['肉桂醛'], note: '研究提示可改善胰岛素敏感性；每日 1-3g' },
   { id: 'five-spice', name: '五香粉', cat: 'condiment', kcal: 340, protein: 9, fat: 10, carb: 55, fiber: 20, sodium: 60, vitFat: ['E', 'K'], vitWater: ['B3'], minerals: ['钙', '铁'], phytochem: ['多种挥发性精油'], note: '八角桂皮花椒等混合，去腥增香' },
   { id: 'curry-powder', name: '咖喱粉', cat: 'condiment', kcal: 325, protein: 13, fat: 14, carb: 45, fiber: 23, sodium: 80, vitFat: ['E', 'K'], vitWater: ['B3', 'B6'], minerals: ['铁', '镁'], phytochem: ['姜黄素'], note: '姜黄素强抗炎抗氧化，配黑胡椒吸收更好' },
@@ -62,7 +62,7 @@ export const CONDIMENTS: IFood[] = [
   { id: 'msg', name: '味精', cat: 'condiment', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 28000, vitFat: [], vitWater: [], minerals: ['钠'], note: '谷氨酸钠，0 热量但钠极高；不直接升嘌呤' },
   { id: 'chicken-essence', name: '鸡精', cat: 'condiment', kcal: 268, protein: 10, fat: 1.5, carb: 40, fiber: 0, sodium: 20000, vitFat: [], vitWater: ['B3'], minerals: ['钠'], note: '味精+盐+鸡粉，极高钠，一小勺约 5g 含钠 1000mg' },
   { id: 'salt', name: '食盐', cat: 'condiment', kcal: 0, protein: 0, fat: 0, carb: 0, fiber: 0, sodium: 39000, vitFat: [], vitWater: [], minerals: ['钠'], note: 'WHO 建议成人每日钠 <2000mg（约 5g 盐）；力量训练出汗多可适当补' },
-  { id: 'honey', name: '蜂蜜', cat: 'condiment', kcal: 321, protein: 0.4, fat: 0, carb: 80, fiber: 0.2, sodium: 4, vitFat: [], vitWater: ['B2', 'B3', 'C'], minerals: ['钾'], phytochem: ['多酚类'], note: '天然糖，训练前后补糖原可用，量控制' },
+  { id: 'honey-condiment', name: '蜂蜜', cat: 'condiment', kcal: 321, protein: 0.4, fat: 0, carb: 80, fiber: 0.2, sodium: 4, vitFat: [], vitWater: ['B2', 'B3', 'C'], minerals: ['钾'], phytochem: ['多酚类'], note: '天然糖，训练前后补糖原可用，量控制' },
   { id: 'chili-oil', name: '辣椒油', cat: 'condiment', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 300, vitFat: ['E', 'K'], vitWater: [], minerals: [], phytochem: ['辣椒素'], note: '纯脂肪，1 汤匙约 130kcal，拌菜滴几滴' },
   { id: 'sichuan-oil', name: '花椒油', cat: 'condiment', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 50, vitFat: ['E', 'K'], vitWater: [], minerals: [], phytochem: ['花椒麻素'], note: '纯脂肪，提麻不增辣，少量' },
 
@@ -75,7 +75,7 @@ export const CONDIMENTS: IFood[] = [
   { id: 'worcestershire', name: '伍斯特酱', cat: 'condiment', kcal: 90, protein: 1.5, fat: 0.1, carb: 20, fiber: 0.3, sodium: 950, vitFat: [], vitWater: ['B3'], minerals: ['钾'], note: '发酵调味汁，牛排/罗宋汤提鲜，含糖' },
   { id: 'curry-paste', name: '咖喱酱（湿）', cat: 'condiment', kcal: 260, protein: 6, fat: 16, carb: 25, fiber: 4, sodium: 2100, vitFat: ['A', 'K'], vitWater: ['B3', 'B6'], minerals: ['铁', '镁'], phytochem: ['姜黄素', '香茅醛'], note: '泰式咖喱底料，油脂+香辛料，辣度可选' },
   { id: 'satay-sauce', name: '沙嗲酱', cat: 'condiment', kcal: 450, protein: 14, fat: 35, carb: 22, fiber: 3, sodium: 1600, vitFat: ['E'], vitWater: ['B3'], minerals: ['锌'], note: '花生+椰浆+香料，高脂高钠，蘸串烧' },
-  { id: 'olive-oil', name: '橄榄油', cat: 'condiment', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], phytochem: ['橄榄多酚'], note: '单不饱和脂肪为主，抗炎；烟点低，凉拌/低温烹饪佳' },
+  { id: 'olive-oil-condiment', name: '橄榄油', cat: 'condiment', kcal: 884, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], phytochem: ['橄榄多酚'], note: '单不饱和脂肪为主，抗炎；烟点低，凉拌/低温烹饪佳' },
   { id: 'duck-fat', name: '鸭油', cat: 'condiment', kcal: 900, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 5, vitFat: ['D'], vitWater: [], minerals: [], note: '烤鸭油，饱和脂肪高；偶尔煎土豆香气足' },
 
   // ---- 酱料扩充二（其他地域/风味） ----

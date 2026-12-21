@@ -24,7 +24,7 @@ export const FRUITS: IFood[] = [
 
   // ---- 浆果与特色 ----
   { id: 'avocado', name: '牛油果', cat: 'fruit', kcal: 160, protein: 2, fat: 15, carb: 9, fiber: 7, sodium: 7, vitFat: ['E', 'K'], vitWater: ['B5', 'B6', 'C'], minerals: ['钾'], phytochem: ['谷胱甘肽：肝脏抗氧化底物', '植物甾醇：辅助降胆固醇'], note: '优质脂肪来源，热量较高' },
-  { id: 'mulberry', name: '桑葚', cat: 'fruit', kcal: 43, protein: 1.4, fat: 0.4, carb: 9.8, fiber: 1.7, sodium: 3, vitFat: [], vitWater: ['C'], minerals: ['铁'], phytochem: ['花青素：抗氧化、护眼', '白藜芦醇：心血管保护'], note: '花青素丰富' },
+  { id: 'mulberry-fruit', name: '桑葚', cat: 'fruit', kcal: 43, protein: 1.4, fat: 0.4, carb: 9.8, fiber: 1.7, sodium: 3, vitFat: [], vitWater: ['C'], minerals: ['铁'], phytochem: ['花青素：抗氧化、护眼', '白藜芦醇：心血管保护'], note: '花青素丰富' },
   { id: 'goji-berry', name: '枸杞（干）', cat: 'fruit', kcal: 349, protein: 14, fat: 0.4, carb: 77, fiber: 13, sodium: 25, vitFat: ['A'], vitWater: ['C', 'B1'], minerals: ['铁', '锌'], phytochem: ['玉米黄质：护眼黄斑', '枸杞多糖：免疫调节'], note: '干品热量密度高，少量食用' },
   { id: 'cranberry', name: '蔓越莓', cat: 'fruit', kcal: 46, protein: 0.4, fat: 0.1, carb: 12, fiber: 4.6, sodium: 2, vitFat: ['K'], vitWater: ['C'], minerals: ['锰'], phytochem: ['原花青素（A型）：抑制大肠杆菌黏附泌尿道，预防尿路感染'], note: '原花青素丰富' },
   { id: 'blackberry', name: '黑莓', cat: 'fruit', kcal: 43, protein: 1.4, fat: 0.5, carb: 10, fiber: 5.3, sodium: 1, vitFat: ['K', 'E'], vitWater: ['C'], minerals: ['锰'], phytochem: ['花青素：抗氧化', '鞣花酸：抗炎'] },
@@ -36,7 +36,7 @@ export const FRUITS: IFood[] = [
   { id: 'lychee', name: '荔枝', cat: 'fruit', kcal: 66, protein: 0.8, fat: 0.4, carb: 16.5, fiber: 1.3, sodium: 1, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '高糖，控制份量' },
   { id: 'coconut-meat', name: '椰肉', cat: 'fruit', kcal: 354, protein: 3.3, fat: 33, carb: 15, fiber: 9, sodium: 20, vitFat: ['E'], vitWater: ['B6'], minerals: ['钾'], note: '高脂高热量，少量' },
   { id: 'coconut-oil', name: '椰子油', cat: 'fruit', kcal: 862, protein: 0, fat: 100, carb: 0, fiber: 0, sodium: 0, vitFat: ['E', 'K'], vitWater: [], minerals: [], note: '纯脂肪（1g≈9kcal），中链甘油三酯（MCT）占比高，生酮/高脂饮食可选；但饱和脂肪为主，心血管敏感者适量' },
-  { id: 'monk-fruit', name: '罗汉果（干果）', cat: 'fruit', kcal: 60, protein: 0.8, fat: 0.3, carb: 15, fiber: 2.5, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['罗汉果甜苷：天然甜味剂（甜度约为蔗糖 200-300 倍，几乎不被吸收、零热量），强抗氧化、护喉润肺'], note: '泡水天然代糖，健身控糖人群友好；市售罗汉果代糖饮品注意配料是否掺其他糖；脾胃虚寒者少量' },
+  { id: 'monk-fruit-fresh', name: '罗汉果（干果）', cat: 'fruit', kcal: 60, protein: 0.8, fat: 0.3, carb: 15, fiber: 2.5, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['罗汉果甜苷：天然甜味剂（甜度约为蔗糖 200-300 倍，几乎不被吸收、零热量），强抗氧化、护喉润肺'], note: '泡水天然代糖，健身控糖人群友好；市售罗汉果代糖饮品注意配料是否掺其他糖；脾胃虚寒者少量' },
 
   // ---- 公开食物成分数据扩充（26 条）：每 100g 参考值 ----
   { id: 'grapefruit', name: '西柚', cat: 'fruit', kcal: 33, protein: 0.8, fat: 0.1, carb: 8.4, fiber: 1.1, sodium: 1, vitFat: [], vitWater: ['C'], minerals: ['钾'] },
@@ -65,7 +65,7 @@ export const FRUITS: IFood[] = [
   { id: 'soursop', name: '释迦（番荔枝）', cat: 'fruit', kcal: 105, protein: 1.6, fat: 0.3, carb: 26, fiber: 3.3, sodium: 4, vitFat: ['C'], vitWater: ['B6', 'C'], minerals: ['钾', '镁'], note: '甜度高，血糖高者适量' },
   { id: 'yellow-peach', name: '黄桃', cat: 'fruit', kcal: 45, protein: 0.8, fat: 0.2, carb: 11, fiber: 1.2, sodium: 5, vitFat: ['A'], vitWater: ['C'], minerals: ['钾'], note: '罐头黄桃含糖浆，鲜食更佳' },
   { id: 'waxberry', name: '杨梅', cat: 'fruit', kcal: 30, protein: 0.8, fat: 0.2, carb: 6.7, fiber: 1, sodium: 2, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['花青素'], note: '花青素抗炎；核可食部分少' },
-  { id: 'hawthorn', name: '山楂', cat: 'fruit', kcal: 95, protein: 0.7, fat: 0.2, carb: 22, fiber: 2, sodium: 10, vitFat: ['A'], vitWater: ['C'], minerals: ['钾', '铁'], note: '有机酸促消化；孕妇及胃酸多者慎食' },
+  { id: 'hawthorn-fresh', name: '山楂', cat: 'fruit', kcal: 95, protein: 0.7, fat: 0.2, carb: 22, fiber: 2, sodium: 10, vitFat: ['A'], vitWater: ['C'], minerals: ['钾', '铁'], note: '有机酸促消化；孕妇及胃酸多者慎食' },
   { id: 'bayberry-dry', name: '杨梅干', cat: 'fruit', kcal: 300, protein: 2, fat: 0.3, carb: 72, fiber: 3, sodium: 40, vitFat: [], vitWater: [], minerals: ['钾'], note: '加糖腌制，高糖' },
   { id: 'red-jujube-fresh', name: '冬枣', cat: 'fruit', kcal: 105, protein: 1, fat: 0.2, carb: 27, fiber: 2, sodium: 5, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '维C含量极高，鲜枣中之王' },
   { id: 'plum-green', name: '青梅', cat: 'fruit', kcal: 30, protein: 0.5, fat: 0.1, carb: 7, fiber: 1.5, sodium: 1, vitFat: [], vitWater: ['C'], minerals: ['钾'], note: '酸度高，多用于腌渍' },
@@ -128,7 +128,7 @@ export const FRUITS: IFood[] = [
   { id: 'cantaloupe', name: '甜瓜/香瓜', cat: 'fruit', kcal: 34, protein: 0.8, fat: 0.2, carb: 8.2, fiber: 0.9, sodium: 16, vitFat: ['A'], vitWater: ['C'], minerals: ['钾'], note: '常见薄皮甜瓜；比哈密瓜更脆更小；夏天吃' },
   { id: 'persimmon-soft', name: '软柿子/火晶柿', cat: 'fruit', kcal: 74, protein: 0.6, fat: 0.2, carb: 18.5, fiber: 1.7, sodium: 1, vitFat: ['A'], vitWater: ['C'], minerals: ['钾'], phytochem: ['鞣酸（未熟高）'], note: '空腹别吃未熟柿子（鞣酸+胃酸形成胃石）；软柿子甜脆柿涩；一次1个；别和螃蟹同吃（传统说法，实际是高蛋白+鞣酸影响消化）' },
   { id: 'pomegranate-seeds', name: '石榴籽', cat: 'fruit', kcal: 83, protein: 1.7, fat: 1.2, carb: 18.7, fiber: 4, sodium: 3, vitFat: ['K'], vitWater: ['C', '叶酸'], minerals: ['钾'], phytochem: ['安石榴苷（果皮高）', '花青素'], note: '吐籽还是嚼碎都行；嚼碎籽油更营养但硬；一碗约100g=83kcal；"抗氧化"主要在果皮，吃果肉效果有限' },
-  { id: 'cherry-tomato', name: '圣女果/小番茄', cat: 'fruit', kcal: 22, protein: 1, fat: 0.2, carb: 4.8, fiber: 1.2, sodium: 9, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['番茄红素'], note: '当水果吃；比大番茄更甜；洗干净带皮吃；番茄红素加热更好吸收，生吃补维C' },
+  { id: 'cherry-tomato-fresh', name: '圣女果/小番茄', cat: 'fruit', kcal: 22, protein: 1, fat: 0.2, carb: 4.8, fiber: 1.2, sodium: 9, vitFat: [], vitWater: ['C'], minerals: ['钾'], phytochem: ['番茄红素'], note: '当水果吃；比大番茄更甜；洗干净带皮吃；番茄红素加热更好吸收，生吃补维C' },
   { id: 'longan-dry', name: '桂圆干/龙眼干', cat: 'fruit', kcal: 313, protein: 4.6, fat: 1, carb: 65.9, fiber: 2, sodium: 4, vitFat: [], vitWater: ['C', 'B2'], minerals: ['铁', '钾'], phytochem: ['腺苷'], note: '高糖干果；泡茶/煲汤；一次5-10g；中医说"补气血"实际就是糖和铁（铁吸收率低）；湿热体质少吃' },
   { id: 'lychee-dry', name: '荔枝干', cat: 'fruit', kcal: 277, protein: 4.3, fat: 1.2, carb: 66, fiber: 1.5, sodium: 3, vitFat: [], vitWater: ['C（干品少）'], minerals: ['钾'], note: '高糖；晒干后更甜；煲汤；别一次吃太多' },
   { id: 'coconut-water', name: '椰子水', cat: 'fruit', kcal: 19, protein: 0.7, fat: 0.2, carb: 3.7, fiber: 1.1, sodium: 105, vitFat: [], vitWater: ['C'], minerals: ['钾', '镁'], note: '天然电解质水；比运动饮料低糖；100ml约19kcal；选100%纯椰子水，别买加了糖的"椰汁饮料"' },

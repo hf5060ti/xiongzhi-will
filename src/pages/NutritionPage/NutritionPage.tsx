@@ -10,6 +10,7 @@ import DailyLog from './sections/DailyLog';
 import TakeoutLibrary from './sections/TakeoutLibrary';
 import AiFoodEstimator from './sections/AiFoodEstimator';
 import MealPlanGenerator from './sections/MealPlanGenerator';
+import DietaryGuidelines from './sections/DietaryGuidelines';
 import { FOODS, type IFood } from '@/data/foods';
 import { CHEN_SHI } from '@/data/coach-videos';
 import { Badge } from '@/components/ui/badge';
@@ -193,6 +194,9 @@ export default function NutritionPage() {
           />
         </div>
       </div>
+
+      {/* 中国居民膳食指南（2022）：八准则 + 宝塔速查 */}
+      <DietaryGuidelines />
 
       {/* 营养素吸收率指南 */}
       <div className="rounded-xl border border-border bg-card p-5 sm:p-6">

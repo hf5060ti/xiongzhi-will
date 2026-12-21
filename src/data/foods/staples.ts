@@ -59,6 +59,7 @@ export const STAPLES: IFood[] = [
   { id: 'wonton', name: '馄饨', cat: 'staple', kcal: 190, protein: 7, fat: 5, carb: 28, fiber: 1.2, sodium: 480, vitFat: [], vitWater: [], minerals: [] },
   { id: 'egg-fried-rice', name: '蛋炒饭', cat: 'staple', kcal: 180, protein: 4.5, fat: 6, carb: 26, fiber: 0.8, sodium: 400, vitFat: [], vitWater: [], minerals: [] },
   { id: 'sushi', name: '寿司（卷）', cat: 'staple', kcal: 150, protein: 5, fat: 2, carb: 28, fiber: 0.5, sodium: 400, vitFat: [], vitWater: [], minerals: [] },
+  { id: 'nigiri-sushi', name: '握寿司（寿司饭团）', cat: 'staple', kcal: 145, protein: 6, fat: 1.5, carb: 28, fiber: 0.4, sodium: 350, vitFat: [], vitWater: ['B12'], minerals: ['硒'], note: '醋饭+一片生鱼，与「寿司（卷）」区分；热量主要来自饭，鱼片提供优质蛋白；一贯约25g≈36kcal，10贯≈360kcal；酱油钠高、芥末刺激胃；选择生鱼须保证来源的新鲜与卫生' },
   { id: 'onigiri', name: '饭团', cat: 'staple', kcal: 160, protein: 3.5, fat: 1.5, carb: 33, fiber: 0.4, sodium: 300, vitFat: [], vitWater: [], minerals: [] },
   { id: 'sandwich-ham', name: '三明治（火腿）', cat: 'staple', kcal: 230, protein: 9, fat: 8, carb: 30, fiber: 1.5, sodium: 600, vitFat: [], vitWater: [], minerals: [] },
   { id: 'roujiamo', name: '肉夹馍', cat: 'staple', kcal: 280, protein: 10, fat: 10, carb: 36, fiber: 1.5, sodium: 500, vitFat: [], vitWater: [], minerals: [] },

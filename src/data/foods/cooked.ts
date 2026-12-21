@@ -161,7 +161,7 @@ export const COOKED: IFood[] = [
   { id: 'tasti-duck', name: '北京烤鸭堡（塔斯汀）', cat: 'cooked', kcal: 460, protein: 20, fat: 18, carb: 52, fiber: 1.5, sodium: 950, vitFat: [], vitWater: ['B3'], minerals: ['钾'], note: '第三方测评约 460 大卡（420-550）；甜面酱+烤鸭片，碳水偏高' },
 
   // ---- 用户点名补充：中式早餐 / 地方小吃 / 熟食 ----
-  { id: 'youtiao', name: '油条', cat: 'cooked', kcal: 388, protein: 7, fat: 18, carb: 51, fiber: 1, sodium: 600, vitFat: [], vitWater: ['B1'], minerals: ['钠'], note: '油炸面食，脂肪高且常含铝膨松剂；配豆浆当早餐偶尔吃，减脂期不建议' },
+  { id: 'youtiao-cooked', name: '油条', cat: 'cooked', kcal: 388, protein: 7, fat: 18, carb: 51, fiber: 1, sodium: 600, vitFat: [], vitWater: ['B1'], minerals: ['钠'], note: '油炸面食，脂肪高且常含铝膨松剂；配豆浆当早餐偶尔吃，减脂期不建议' },
   { id: 'baozi-pork', name: '猪肉包子（1个约80g）', cat: 'cooked', kcal: 230, protein: 8, fat: 10, carb: 28, fiber: 1, sodium: 450, vitFat: [], vitWater: ['B1'], minerals: [], note: '面皮+猪肥瘦肉馅，脂肪主要来自馅；2个约160g=370kcal，配豆浆+鸡蛋平衡' },
   { id: 'shaomai', name: '猪肉糯米烧麦（1个约60g）', cat: 'cooked', kcal: 236, protein: 7, fat: 8, carb: 35, fiber: 1, sodium: 400, vitFat: [], vitWater: [], minerals: [], note: '糯米+肉丁，碳水为主；4个约240g=566kcal，主食份量' },
   { id: 'huainan-beef-soup', name: '淮南牛肉汤（每100g汤）', cat: 'cooked', kcal: 60, protein: 5, fat: 2, carb: 4, fiber: 0, sodium: 800, vitFat: [], vitWater: ['B12'], minerals: ['铁'], note: '安徽淮南名吃；汤本身低卡，但钠极高（一碗约2000mg）；配粉丝/千张后碳水飙升，少喝汤、多吃牛肉' },
@@ -190,12 +190,12 @@ export const COOKED: IFood[] = [
 
   // ---- 用户点名：武汉热干面 / 各类饺子 / 小笼包 / 馒头 ----
   { id: 'hot-dry-noodle', name: '武汉热干面（每100g碗装）', cat: 'cooked', kcal: 198, protein: 6, fat: 8, carb: 26, fiber: 1, sodium: 700, vitFat: [], vitWater: ['B1'], minerals: ['钙'], phytochem: ['芝麻木脂素（芝麻酱）'], note: '湖北武汉名吃；碱水面+芝麻酱+萝卜丁+葱花；一碗约400g=792kcal，芝麻酱是热量主力；蛋白质偏低，建议加个蛋或豆皮' },
-  { id: 'dumpling-pork', name: '猪肉饺子（熟，每只约20g）', cat: 'cooked', kcal: 240, protein: 9, fat: 10, carb: 28, fiber: 0.8, sodium: 450, vitFat: [], vitWater: ['B1'], minerals: ['锌'], note: '猪肥瘦肉馅；10只约200g=480kcal；蘸醋+蒜，少喝饺子汤（钠）；减脂期可加大白菜比例' },
+  { id: 'dumpling-pork-cooked', name: '猪肉饺子（熟，每只约20g）', cat: 'cooked', kcal: 240, protein: 9, fat: 10, carb: 28, fiber: 0.8, sodium: 450, vitFat: [], vitWater: ['B1'], minerals: ['锌'], note: '猪肥瘦肉馅；10只约200g=480kcal；蘸醋+蒜，少喝饺子汤（钠）；减脂期可加大白菜比例' },
   { id: 'dumpling-lamb', name: '羊肉饺子（熟，每只约20g）', cat: 'cooked', kcal: 230, protein: 10, fat: 9, carb: 27, fiber: 0.8, sodium: 480, vitFat: [], vitWater: ['B12'], minerals: ['锌', '铁'], note: '羊肉胡萝卜/大葱馅；脂肪略低于猪肉饺；10只约460kcal；膻味因人而异' },
   { id: 'dumpling-beef', name: '牛肉饺子（熟，每只约20g）', cat: 'cooked', kcal: 220, protein: 11, fat: 7, carb: 28, fiber: 0.8, sodium: 460, vitFat: [], vitWater: ['B12'], minerals: ['铁', '锌'], note: '牛肉芹菜/大葱馅；蛋白质高于猪肉饺，脂肪更低；10只约440kcal；配蒜泥醋' },
   { id: 'dumpling-shrimp', name: '虾饺（熟，每只约25g）', cat: 'cooked', kcal: 180, protein: 8, fat: 5, carb: 26, fiber: 0.5, sodium: 500, vitFat: [], vitWater: ['B12'], minerals: ['硒', '钙'], note: '广式早茶点心；澄面皮+鲜虾仁；皮薄馅鲜，脂肪低；6只约150g=270kcal；嘌呤中等，痛风急性期少吃' },
   { id: 'dumpling-steam', name: '蒸饺（熟，每只约20g）', cat: 'cooked', kcal: 225, protein: 8, fat: 8, carb: 30, fiber: 0.8, sodium: 460, vitFat: [], vitWater: ['B1'], minerals: [], note: '蒸制比煎饺少油；馅荤素决定热量；10只约200g=450kcal；蘸醋+辣椒油另算热量' },
-  { id: 'xiaolongbao', name: '小笼包（1个约35g）', cat: 'cooked', kcal: 230, protein: 8, fat: 10, carb: 26, fiber: 0.5, sodium: 550, vitFat: [], vitWater: ['B1'], minerals: ['磷'], note: '上海/江南名点；薄皮+猪肉馅+皮冻汤汁；一笼8个约280g=644kcal；先开窗喝汤再吃包，小心烫嘴；钠偏高' },
+  { id: 'xiaolongbao-cooked', name: '小笼包（1个约35g）', cat: 'cooked', kcal: 230, protein: 8, fat: 10, carb: 26, fiber: 0.5, sodium: 550, vitFat: [], vitWater: ['B1'], minerals: ['磷'], note: '上海/江南名点；薄皮+猪肉馅+皮冻汤汁；一笼8个约280g=644kcal；先开窗喝汤再吃包，小心烫嘴；钠偏高' },
   { id: 'mantou-white', name: '白面馒头（1个约100g）', cat: 'cooked', kcal: 223, protein: 7, fat: 1.1, carb: 47, fiber: 1.3, sodium: 165, vitFat: [], vitWater: ['B1'], minerals: [], note: '高碳低脂，练后快碳；发面好消化，肠胃弱时友好；1个约223kcal，配鸡蛋/豆浆补蛋白' },
 
   // ---- 用户点名：酸菜鱼 / 水煮鱼 ----
@@ -205,4 +205,40 @@ export const COOKED: IFood[] = [
   // ---- 用户点名补充 ----
   { id: 'mao-er-ger-noodle', name: '山西猫耳朵（面食，带卤）', cat: 'cooked', kcal: 160, protein: 5, fat: 4, carb: 26, fiber: 1.5, sodium: 400, vitFat: [], vitWater: ['B族'], minerals: ['铁'], note: '山西传统面食，面团搓成猫耳形状；配番茄鸡蛋/炸酱/羊肉卤；一份约300g=480kcal；比挂面口感筋道，但本质还是精制碳水；减脂期配多蔬菜少卤油' },
   { id: 'kao-ji', name: '烤鸡（整只，每100g可食部）', cat: 'cooked', kcal: 250, protein: 22, fat: 17, carb: 2, fiber: 0, sodium: 600, vitFat: ['A'], vitWater: ['B12', 'B6'], minerals: ['铁', '锌'], note: '【热量炸弹/放纵餐】整只烤鸡约1kg可食部≈2500kcal；鸡皮脂肪占大头（去皮约180kcal/100g）；钠重（腌料）；适合放纵餐，别当日常蛋白；鸡腿/鸡翅部位更肥；配蔬菜解腻' },
+
+  // ---- 用户点名：国内街边小吃 / 中原大席菜（每100g熟重估算） ----
+  { id: 'fuyang-juanmo', name: '阜阳卷馍', cat: 'cooked', kcal: 138, protein: 5, fat: 5, carb: 17, fiber: 1.2, sodium: 380, vitFat: ['A'], vitWater: ['B1', 'B2'], minerals: ['铁'], note: '皖北名吃：面皮卷豆芽、面筋、香菜，浇辣椒油；一份约450g≈620kcal；面筋是植物蛋白但非完全蛋白，建议配蛋/肉补优质蛋白；油泼辣子是热量主力，减脂期少浇' },
+  { id: 'jidan-guanbing', name: '鸡蛋灌饼', cat: 'cooked', kcal: 171, protein: 6, fat: 7, carb: 21, fiber: 1, sodium: 420, vitFat: ['A'], vitWater: ['B1', 'B2'], minerals: ['钙'], note: '街头早点：面饼灌鸡蛋+生菜+甜面酱；一个约280g≈480kcal；加油条/里脊会翻到600kcal+；酱料含糖钠，可要求少酱；蛋白主要来自蛋，加里脊更顶饱' },
+  { id: 'jinsi-bing', name: '金丝饼', cat: 'cooked', kcal: 255, protein: 5, fat: 11, carb: 33, fiber: 1, sodium: 380, vitFat: [], vitWater: ['B1'], minerals: [], note: '千层烙饼，刷油烙制，碳水+脂肪双高；一张约220g≈560kcal；本质精制碳水，减脂期当主食只吃半张并配蛋白蔬菜' },
+  { id: 'zhachou-doufu', name: '炸臭豆腐', cat: 'cooked', kcal: 210, protein: 14, fat: 15, carb: 8, fiber: 1, sodium: 780, vitFat: [], vitWater: ['B1', 'B12'], minerals: ['钙'], phytochem: ['大豆异黄酮'], note: '豆腐发酵后油炸，外酥里嫩；小份160g≈340kcal，酱料+辣油是热量变量；钠很高（卤水+酱），高血压/减脂水肿期少蘸料；蛋白来自大豆但油炸吸油多' },
+  { id: 'laoshi-jidangao', name: '老式鸡蛋糕', cat: 'cooked', kcal: 347, protein: 6, fat: 15, carb: 48, fiber: 0.5, sodium: 180, vitFat: ['A', 'D'], vitWater: ['B2'], minerals: ['钙'], note: '老式海绵蛋糕，鸡蛋+糖+面粉，无水配方但糖油不低；4块约150g≈520kcal；当加餐别整盒吃，配无糖豆浆/茶解腻；糖友注意升糖' },
+  { id: 'xiaoyao-hulatang', name: '逍遥镇胡辣汤', cat: 'cooked', kcal: 80, protein: 3.5, fat: 3, carb: 9.5, fiber: 0.6, sodium: 620, vitFat: ['A'], vitWater: ['B1'], minerals: ['铁'], note: '河南胡辣汤：胡椒+肉汤+面筋+木耳，勾芡；一碗400g≈320kcal；汤本身热量不高但钠重（胡椒提味靠盐），配油馍头/水煎包才是热量大头；晨起暖胃但水肿期少喝汤' },
+  { id: 'henan-huimian', name: '河南烩面', cat: 'cooked', kcal: 105, protein: 5, fat: 3.5, carb: 13, fiber: 0.8, sodium: 560, vitFat: ['A'], vitWater: ['B1', 'B12'], minerals: ['铁', '钙'], note: '羊肉汤烩宽面，配海带、粉丝、豆腐皮；一碗650g≈680kcal（面+汤+羊肉）；汤色奶白是羊油乳化，脂肪不少；只要面少喝汤可降热量；高蛋白优于普通汤面' },
+  { id: 'maxia', name: '麻虾（小虾宴席做法）', cat: 'cooked', kcal: 120, protein: 24, fat: 2.5, carb: 2, fiber: 0, sodium: 450, vitFat: [], vitWater: ['B12'], minerals: ['钙', '磷', '硒'], note: '中原大席常见小虾，整只带壳吃，钙含量高；高蛋白低脂，是宴席里少见的优质蛋白菜；做法若裹粉油炸热量翻倍；痛风急性期注意嘌呤（整虾属中高嘌呤）' },
+  { id: 'kouwan-surou', name: '扣碗酥肉', cat: 'cooked', kcal: 208, protein: 16, fat: 14, carb: 7, fiber: 0.5, sodium: 720, vitFat: [], vitWater: ['B1', 'B12'], minerals: ['铁', '锌'], note: '中原大席八大碗之一：炸酥肉上碗蒸制；一块肉先炸后蒸，吸油不少；钠偏高（调味+蒸汁）；宴席里属"硬菜"，吃两块解馋即可，别当低脂蛋白' },
+  { id: 'zhengcai-yeshi', name: '蒸菜（蒸野菜）', cat: 'cooked', kcal: 80, protein: 4, fat: 4, carb: 9, fiber: 2.5, sodium: 300, vitFat: ['A', 'K'], vitWater: ['B1', 'C'], minerals: ['钙', '铁'], phytochem: ['叶绿素', '类黄酮'], note: '中原大席素菜：槐花/荠菜/茼蒿拌面蒸制；纤维高、热量低，但拌面和蘸蒜汁要计入；减脂期宴席里优先选它；注意野菜需确认来源安全' },
+  { id: 'babao-fan', name: '八宝饭', cat: 'cooked', kcal: 190, protein: 3, fat: 4, carb: 36, fiber: 0.8, sodium: 60, vitFat: [], vitWater: ['B1'], minerals: ['磷'], note: '中原大席甜碗：糯米+豆沙+红枣+猪油蒸制；一碗200g≈380kcal，糯米升糖快、猪油增香；糖尿病/减脂期浅尝一口即可' },
+
+  // ---- 用户点名第二批：家常菜 / 汤羹 / 小吃 ----
+  { id: 'hongzhuo-luyu', name: '红灼鲈鱼（红烧鲈鱼）', cat: 'cooked', kcal: 128, protein: 17, fat: 6, carb: 2, fiber: 0.2, sodium: 620, vitFat: [], vitWater: ['B12', 'B6'], minerals: ['硒', '磷'], phytochem: ['Omega-3（鲈鱼）'], note: '鲈鱼先煎后红烧，酱油+糖+料酒调味；鱼肉本身低脂高蛋白（清蒸约105kcal/100g），红烧因煎油和糖汁升到约128；钠偏高（酱油），减脂期少浇汁；嘌呤中等' },
+  { id: 'qingzheng-luyu', name: '清蒸鲈鱼', cat: 'cooked', kcal: 105, protein: 19, fat: 3, carb: 0.5, fiber: 0, sodium: 280, vitFat: ['D'], vitWater: ['B12', 'B6'], minerals: ['硒', '磷'], phytochem: ['Omega-3（鲈鱼）', 'DHA'], note: '低脂高蛋白典范：鲈鱼清蒸不额外加油，DHA/Omega-3 保留好；一条约600g可食部约400g=420kcal；蘸蒸鱼豉油钠高，控量；痛风急性期注意嘌呤' },
+  { id: 'zha-mogu', name: '炸蘑菇', cat: 'cooked', kcal: 265, protein: 8, fat: 18, carb: 19, fiber: 2.5, sodium: 480, vitFat: [], vitWater: ['B1', 'B2'], minerals: ['钾', '磷'], phytochem: ['香菇多糖'], note: '平菇/杏鲍菇裹面糊油炸，菌菇本身极低热量（约30kcal/100g），吸油后翻到约265；撒椒盐钠高；解馋可以，别当低脂蔬菜；空气炸锅少油可降到约150' },
+  { id: 'zhuerduo', name: '猪耳朵（卤/凉拌）', cat: 'cooked', kcal: 245, protein: 22, fat: 16, carb: 2, fiber: 0, sodium: 780, vitFat: [], vitWater: ['B12'], minerals: ['锌', '铁'], note: '软骨+胶质口感脆，蛋白不低但脂肪与钠都高（卤汁+蘸料）；一盘约150g≈370kcal；嘌呤中高，痛风少碰；减脂期当加餐需控量' },
+  { id: 'baochao-youyu', name: '爆炒鱿鱼', cat: 'cooked', kcal: 145, protein: 18, fat: 7, carb: 2, fiber: 0.3, sodium: 720, vitFat: [], vitWater: ['B12', 'B3'], minerals: ['硒', '铜'], note: '鱿鱼本身低脂高蛋白（约92kcal/100g），爆炒加油和酱料升到约145；钠高（生抽/蚝油）；胆固醇含量偏高但膳食胆固醇影响有限；嘌呤较高，痛风急性期避免' },
+  { id: 'yangrou-tang', name: '羊肉汤', cat: 'cooked', kcal: 85, protein: 7, fat: 5, carb: 2, fiber: 0.2, sodium: 560, vitFat: ['A', 'D'], vitWater: ['B12'], minerals: ['铁', '锌'], note: '羊肉清汤，汤色奶白是脂肪乳化（羊油），热量主要来自汤中脂肪；一碗500g≈425kcal；撒香菜蒜苗提味，少放盐；高嘌呤，痛风急性期少喝汤；与河南烩面的汤底同源' },
+  { id: 'wanzi-tang', name: '丸子汤', cat: 'cooked', kcal: 95, protein: 6, fat: 6, carb: 4, fiber: 0.5, sodium: 680, vitFat: [], vitWater: ['B1', 'B12'], minerals: ['磷'], note: '中原常见汤羹：肉丸（猪肉/牛肉）+萝卜/白菜+粉丝；丸子掺淀粉且常先炸后煮，脂肪不低；一碗500g≈475kcal；钠高（汤调味），水肿期少喝汤；选清汤少油版本更稳' },
+  { id: 'saniao-niurouwan', name: '撒尿牛肉丸', cat: 'cooked', kcal: 165, protein: 12, fat: 9, carb: 8, fiber: 0.5, sodium: 820, vitFat: [], vitWater: ['B12'], minerals: ['铁', '锌'], note: '潮汕/港式火锅料，爆浆牛肉丸；真材实料款蛋白较高，但市售常掺淀粉和肥肉，钠很高（820mg/100g）；一颗约25g≈41kcal，5颗≈205kcal；火锅汤底另算；选配料表牛肉靠前、淀粉靠后的' },
+
+  // ---- 用户点名第三批：肉类熟菜 ----
+  { id: 'xiaoyangpai', name: '小羊排（烤/煎）', cat: 'cooked', kcal: 295, protein: 22, fat: 22, carb: 1, fiber: 0, sodium: 480, vitFat: ['B12'], vitWater: ['B12', 'B6'], minerals: ['铁', '锌'], note: '带骨羊肋排，烤/煎熟重估算；一块约120g≈354kcal，脂肪占大头；孜然/椒盐钠高；高蛋白但热量密度大，增肌期可吃、减脂期控量；与生鲜羊排（299kcal）口径接近' },
+  { id: 'zhupai', name: '猪排（炸/煎）', cat: 'cooked', kcal: 320, protein: 20, fat: 22, carb: 10, fiber: 0.5, sodium: 620, vitFat: [], vitWater: ['B1', 'B12'], minerals: ['锌', '铁'], note: '猪大排裹粉油炸约320kcal/100g，煎猪排（不裹粉）约250；一块约150g炸排≈480kcal；裹粉吸油+酱汁是热量主力；减脂期选煎制、去肥边、少酱' },
+
+  // ---- 用户点名：白米饭按干湿两种口感拆分（同为熟重100g，含水量不同→热量不同） ----
+  { id: 'rice-cooked-dry', name: '白米饭（偏干/粒粒分明）', cat: 'cooked', kcal: 130, protein: 3, fat: 0.3, carb: 28.5, fiber: 0.4, sodium: 2, vitFat: [], vitWater: ['B1'], minerals: [], note: '水米比偏低、焖得偏干，含水量少→同重量下碳水密度更高（约130kcal/100g）；一碗约150g≈195kcal； 练后快碳、需要能量密度选它；升糖快，控量' },
+  { id: 'rice-cooked-moist', name: '白米饭（偏湿/软糯）', cat: 'cooked', kcal: 100, protein: 2.2, fat: 0.2, carb: 22, fiber: 0.3, sodium: 2, vitFat: [], vitWater: ['B1'], minerals: [], note: '水米比偏高、焖得软糯，含水量多→同重量下热量更低（约100kcal/100g）；一碗约150g≈150kcal；适合想吃饱但控热量、肠胃弱者；注意别因此多盛饭，总量才是关键' },
+
+  // ---- 用户点名第四批：熟菜 ----
+  { id: 'tantao-niuxiong', name: '碳烤牛胸肉', cat: 'cooked', kcal: 265, protein: 27, fat: 17, carb: 2, fiber: 0, sodium: 520, vitFat: [], vitWater: ['B12', 'B3', 'B6'], minerals: ['铁', '锌'], note: '牛胸肉慢火碳烤，高蛋白但脂肪不低（雪花纹脂肪）；一份约150g≈398kcal；撒盐/腌料钠高；烤焦部分含AGEs，别吃焦黑处；增肌期优质蛋白，减脂期控份量' },
+  { id: 'xihu-cuyu', name: '西湖醋鱼', cat: 'cooked', kcal: 112, protein: 15, fat: 3, carb: 6, fiber: 0.2, sodium: 620, vitFat: [], vitWater: ['B12'], minerals: ['硒', '钙'], note: '杭州名菜：草鱼/鲈鱼水煮后浇糖醋芡汁；鱼肉本身低脂高蛋白，热量主要来自糖醋汁（糖+淀粉）；一份约400g≈448kcal；醋汁含糖、钠偏高，减脂期少浇汁；嘌呤中等' },
+  { id: 'ningbo-niangao', name: '宁波年糕（炒/煮）', cat: 'cooked', kcal: 165, protein: 4, fat: 3, carb: 33, fiber: 0.6, sodium: 380, vitFat: [], vitWater: ['B1'], minerals: [], note: '宁波水磨年糕，粳米制成，软糯耐嚼；纯年糕约154kcal/100g，炒菜加油和调料升到约165；一份约200g≈330kcal；本质是精制碳水、升糖快，配青菜鸡蛋肉丝更均衡；减脂期当主食只吃半份' },
 ];

@@ -7,6 +7,7 @@ import type { IFood } from './types';
 export const SEAFOODS: IFood[] = [
   // ---- 鱼类 ----
   { id: 'salmon', name: '三文鱼（生）', cat: 'seafood', kcal: 208, protein: 20, fat: 13, carb: 0, fiber: 0, sodium: 59, vitFat: ['D'], vitWater: ['B12'], minerals: ['硒', '钾'], note: '富含欧米伽3' },
+  { id: 'sashimi', name: '生鱼片（刺身拼盘）', cat: 'seafood', kcal: 135, protein: 22, fat: 4.5, carb: 0.5, fiber: 0, sodium: 65, vitFat: ['D'], vitWater: ['B12', 'B3'], minerals: ['硒', '碘'], note: '刺身拼盘综合值（三文鱼/金枪鱼/鲷鱼等），高蛋白低脂、保留DHA/EPA；一盘约150g≈203kcal；⚠ 生食须来源可靠、冷链完整，孕妇/老人/免疫低下者避免；芥末酱油钠高' },
   { id: 'tuna-canned', name: '金枪鱼（水浸罐头）', cat: 'seafood', kcal: 132, protein: 28, fat: 1, carb: 0, fiber: 0, sodium: 320, vitFat: ['D'], vitWater: ['B3', 'B6', 'B12'], minerals: ['硒'], note: '嘌呤中等' },
   { id: 'pomfret', name: '鲳鱼', cat: 'seafood', kcal: 140, protein: 18, fat: 7, carb: 0, fiber: 0, sodium: 70, vitFat: ['D'], vitWater: ['B12'], minerals: ['硒'] },
   { id: 'crucian', name: '鲫鱼', cat: 'seafood', kcal: 108, protein: 18, fat: 3.5, carb: 0.8, fiber: 0, sodium: 55, vitFat: [], vitWater: ['B12'], minerals: ['硒'], note: '嘌呤中等' },

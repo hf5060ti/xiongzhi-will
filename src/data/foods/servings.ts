@@ -54,6 +54,8 @@ export const SERVING_ANCHORS: Record<string, FoodServing[]> = {
   'brown-rice-cooked': [{ label: '1 碗', grams: 150 }],
   'glutinous-rice-cooked': [{ label: '1 碗', grams: 150 }],
   'rice-dry': [{ label: '1 量米杯', grams: 150 }, { label: '1 小碗（生米）', grams: 80 }],
+  'rice-cooked-dry': [{ label: '1 碗（小）', grams: 130 }, { label: '1 碗（标准）', grams: 150 }],
+  'rice-cooked-moist': [{ label: '1 碗（小）', grams: 130 }, { label: '1 碗（标准）', grams: 150 }],
   'brown-rice-dry': [{ label: '1 量米杯', grams: 150 }],
   'black-rice-dry': [{ label: '1 量米杯', grams: 150 }],
   'oatmeal-dry': [{ label: '1 份', grams: 40 }, { label: '1 平汤匙', grams: 12 }],

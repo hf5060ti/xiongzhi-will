@@ -9,6 +9,8 @@ export type TakeoutCategory =
   | '米饭简餐'
   | '粉面米线'
   | '面点小吃'
+  | '街边小吃'
+  | '中原大席'
   | '汉堡炸鸡'
   | '麻辣锅'
   | '烧烤夜宵'
@@ -48,6 +50,8 @@ export const TAKEOUT_CATEGORIES: TakeoutCategory[] = [
   '米饭简餐',
   '粉面米线',
   '面点小吃',
+  '街边小吃',
+  '中原大席',
   '汉堡炸鸡',
   '麻辣锅',
   '烧烤夜宵',
@@ -981,6 +985,129 @@ export const TAKEOUT_STORES: TakeoutStore[] = [
       { id: 'mangmang', name: '多肉芒芒甘露（标准杯）', grams: 500, kcal: 280, protein: 2, fat: 3, carb: 62 },
       { id: 'meimei', name: '芝芝莓莓（标准杯）', grams: 500, kcal: 300, protein: 4, fat: 7, carb: 58, tag: '招牌' },
       { id: 'lvyan', name: '纯绿妍茶后（标准杯）', grams: 500, kcal: 30, protein: 0, fat: 0, carb: 7, tag: '低卡' },
+    ],
+  },
+
+  // ── 街边小吃（国内常见，用户点名补充） ────────────────────
+  {
+    id: 'fuyang-juanmo',
+    name: '阜阳卷馍',
+    mark: '馍',
+    category: '街边小吃',
+    tone: 'red',
+    desc: '皖北卷馍，面皮裹豆芽面筋',
+    dishes: [
+      { id: 'juanmo', name: '招牌卷馍', grams: 450, kcal: 620, protein: 22, fat: 22, carb: 78, tag: '招牌' },
+      { id: 'jiajidan', name: '加蛋卷馍', grams: 480, kcal: 700, protein: 28, fat: 26, carb: 80 },
+      { id: 'jialiji', name: '加里脊卷馍', grams: 500, kcal: 780, protein: 36, fat: 32, carb: 80, tag: '高蛋白' },
+      { id: 'sumo', name: '素卷馍（无蛋无肉）', grams: 400, kcal: 480, protein: 12, fat: 14, carb: 76, tag: '低卡' },
+      { id: 'lvdouzhou', name: '绿豆稀饭', grams: 300, kcal: 110, protein: 4, fat: 1, carb: 23 },
+    ],
+  },
+  {
+    id: 'jidan-guanbing',
+    name: '鸡蛋灌饼',
+    mark: '饼',
+    category: '街边小吃',
+    tone: 'paper',
+    desc: '街头早点，饼里灌蛋',
+    dishes: [
+      { id: 'jidan', name: '鸡蛋灌饼', grams: 280, kcal: 480, protein: 16, fat: 20, carb: 58, tag: '招牌' },
+      { id: 'jialiji', name: '加里脊灌饼', grams: 330, kcal: 640, protein: 30, fat: 28, carb: 58, tag: '高蛋白' },
+      { id: 'jiahuotui', name: '加火腿灌饼', grams: 310, kcal: 560, protein: 18, fat: 26, carb: 58 },
+      { id: 'shuangdan', name: '双蛋灌饼', grams: 300, kcal: 560, protein: 22, fat: 28, carb: 54 },
+      { id: 'doujiang', name: '豆浆', grams: 350, kcal: 120, protein: 6, fat: 4, carb: 14, tag: '低卡' },
+    ],
+  },
+  {
+    id: 'zhachou-doufu',
+    name: '炸臭豆腐',
+    mark: '臭',
+    category: '街边小吃',
+    tone: 'ink',
+    desc: '外酥里嫩，酱料是热量变量',
+    dishes: [
+      { id: 'xiaofen', name: '炸臭豆腐（小份）', grams: 160, kcal: 340, protein: 14, fat: 21, carb: 24, tag: '招牌' },
+      { id: 'dafen', name: '炸臭豆腐（大份）', grams: 240, kcal: 500, protein: 20, fat: 31, carb: 36, tag: '高热量' },
+      { id: 'lajiang', name: '加辣酱臭豆腐', grams: 180, kcal: 390, protein: 14, fat: 25, carb: 30 },
+      { id: 'sudoufu', name: '酥炸豆腐（不臭）', grams: 160, kcal: 360, protein: 16, fat: 24, carb: 22 },
+      { id: 'lvdoutang', name: '绿豆汤', grams: 300, kcal: 90, protein: 2, fat: 0, carb: 22, tag: '低卡' },
+    ],
+  },
+  {
+    id: 'jinsi-bing',
+    name: '金丝饼',
+    mark: '金',
+    category: '街边小吃',
+    tone: 'red',
+    desc: '千丝烙饼，碳水密集',
+    dishes: [
+      { id: 'jinsibing', name: '金丝饼（1 张）', grams: 220, kcal: 560, protein: 12, fat: 24, carb: 72, tag: '招牌' },
+      { id: 'jidan', name: '鸡蛋金丝饼', grams: 250, kcal: 640, protein: 18, fat: 28, carb: 76 },
+      { id: 'rousong', name: '肉松金丝饼', grams: 240, kcal: 680, protein: 20, fat: 30, carb: 78 },
+      { id: 'banzhang', name: '金丝饼（半张）', grams: 110, kcal: 280, protein: 6, fat: 12, carb: 36, tag: '低卡' },
+    ],
+  },
+  {
+    id: 'laoshi-jidangao',
+    name: '老式鸡蛋糕',
+    mark: '糕',
+    category: '街边小吃',
+    tone: 'paper',
+    desc: '老式海绵蛋糕，纯碳水加糖油',
+    dishes: [
+      { id: 'jidangao', name: '老式鸡蛋糕（4 块）', grams: 150, kcal: 520, protein: 9, fat: 22, carb: 72, tag: '高热量' },
+      { id: 'wushui', name: '无水蛋糕', grams: 140, kcal: 490, protein: 8, fat: 21, carb: 68 },
+      { id: 'fengmi', name: '蜂蜜鸡蛋糕', grams: 160, kcal: 550, protein: 8, fat: 23, carb: 76, tag: '招牌' },
+      { id: 'liangkuai', name: '鸡蛋糕（2 块）', grams: 75, kcal: 260, protein: 5, fat: 11, carb: 36 },
+    ],
+  },
+
+  // ── 中原大席（豫东 / 皖北宴席菜，用户点名补充） ───────────
+  {
+    id: 'zhongyuan-daxi',
+    name: '中原大席',
+    mark: '席',
+    category: '中原大席',
+    tone: 'ink',
+    desc: '豫东宴席八大碗，扣碗蒸菜为主',
+    dishes: [
+      { id: 'maxia', name: '麻虾（小虾宴席做法）', grams: 150, kcal: 180, protein: 24, fat: 8, carb: 4, tag: '高蛋白' },
+      { id: 'kouwan-surou', name: '扣碗酥肉', grams: 250, kcal: 520, protein: 28, fat: 38, carb: 18, tag: '招牌' },
+      { id: 'tiaozirou', name: '条子肉（扣碗红烧肉）', grams: 200, kcal: 680, protein: 18, fat: 62, carb: 8, tag: '高热量' },
+      { id: 'zhengcai', name: '蒸菜（蒸野菜）', grams: 200, kcal: 160, protein: 5, fat: 8, carb: 18, tag: '低卡' },
+      { id: 'babao', name: '八宝饭', grams: 200, kcal: 380, protein: 5, fat: 8, carb: 72 },
+      { id: 'liangcai', name: '大席凉拌菜', grams: 150, kcal: 90, protein: 3, fat: 5, carb: 9, tag: '低卡' },
+    ],
+  },
+  {
+    id: 'xiaoyao-hulatang',
+    name: '逍遥镇胡辣汤',
+    mark: '胡',
+    category: '面点小吃',
+    tone: 'red',
+    desc: '河南胡辣汤配油馍头',
+    dishes: [
+      { id: 'niurou', name: '牛肉胡辣汤', grams: 400, kcal: 320, protein: 14, fat: 12, carb: 38, tag: '招牌' },
+      { id: 'putong', name: '普通胡辣汤', grams: 400, kcal: 260, protein: 8, fat: 10, carb: 36 },
+      { id: 'youmotou', name: '油馍头（4 个）', grams: 120, kcal: 360, protein: 8, fat: 16, carb: 46 },
+      { id: 'shuijianbao', name: '水煎包（4 个）', grams: 180, kcal: 420, protein: 12, fat: 18, carb: 52 },
+      { id: 'liangcai', name: '凉拌小菜', grams: 100, kcal: 60, protein: 2, fat: 2, carb: 8, tag: '低卡' },
+    ],
+  },
+  {
+    id: 'henan-huimian',
+    name: '河南烩面',
+    mark: '烩',
+    category: '粉面米线',
+    tone: 'paper',
+    desc: '羊肉烩面，汤宽面筋道',
+    dishes: [
+      { id: 'yangrou', name: '羊肉烩面', grams: 650, kcal: 680, protein: 32, fat: 22, carb: 88, tag: '招牌' },
+      { id: 'niurou', name: '牛肉烩面', grams: 650, kcal: 660, protein: 34, fat: 20, carb: 86, tag: '高蛋白' },
+      { id: 'sanxian', name: '三鲜烩面', grams: 650, kcal: 620, protein: 26, fat: 18, carb: 88 },
+      { id: 'hongshaorou', name: '红烧肉碗', grams: 200, kcal: 680, protein: 18, fat: 62, carb: 8, tag: '高热量' },
+      { id: 'huanggua', name: '凉拌黄瓜', grams: 120, kcal: 50, protein: 2, fat: 2, carb: 6, tag: '低卡' },
     ],
   },
 ];

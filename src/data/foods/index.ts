@@ -18,6 +18,7 @@ import { CONDIMENTS } from './condiments';
 import { DRINKS } from './drinks';
 import { CONNECTIVE_TISSUE_FOODS } from './connective-tissue';
 import { CHAIN_STORE_FOODS } from './chain-stores';
+import { CFCD_FOODS } from './cfcd';
 
 export const FOODS: IFood[] = [
   ...MEATS,
@@ -35,6 +36,7 @@ export const FOODS: IFood[] = [
   ...DRINKS,
   ...CONNECTIVE_TISSUE_FOODS,
   ...CHAIN_STORE_FOODS,
+  ...CFCD_FOODS,
 ];
 
 export type { FoodCategory, IFood } from './types';
